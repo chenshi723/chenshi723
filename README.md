@@ -18,6 +18,8 @@
 <p>
   <a href="#-双旗舰本地-ai-编程工作站"><b>双旗舰工作站</b></a>
   &nbsp;·&nbsp;
+  <a href="https://chenshi723.github.io/codnexture/"><b>双旗舰官网</b></a>
+  &nbsp;·&nbsp;
   <a href="#-底层基建与自托管组件"><b>底层基建</b></a>
   &nbsp;·&nbsp;
   <a href="#-开源贡献与源码级审计"><b>开源贡献与审计</b></a>
@@ -33,7 +35,7 @@
 
 ### ✦ 双旗舰本地 AI 编程工作站
 
-> 不把手机做成云端容器的遥控器——两款应用均基于**免 Root、免 proot、纯原生 Java 144Hz 界面**打造，将完整 Linux 工具链与官方原版 AI 编程引擎直接运行在你自己的 Android 设备芯片上，支持独立包名**同机共存、零广告、零遥测**。
+> 不把手机做成云端容器的遥控器——两款应用均基于**免 Root、免 proot、纯原生 Java 144Hz 界面**打造，将完整 Linux 工具链与官方原版 AI 编程引擎直接运行在你自己的 Android 设备芯片上，支持独立包名**同机共存、零广告、零遥测**。详见 [**双旗舰交互官网**](https://chenshi723.github.io/codnexture/) 与 [**双旗舰对比指南**](https://github.com/chenshi723/codnexture/blob/main/docs/dual-flagship.zh-CN.md)（[EN](https://github.com/chenshi723/codnexture/blob/main/docs/dual-flagship.md)）。
 
 <table>
   <tr>
@@ -61,6 +63,10 @@
       </ul>
       <p>
         <a href="https://github.com/chenshi723/hachineo/releases/latest"><b>📦 最新版本</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/chenshi723/hachineo/blob/main/docs/README.md"><b>📚 文档中心</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/chenshi723/hachineo/blob/main/SECURITY.md"><b>🛡️ 安全策略</b></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/chenshi723/hachineo/discussions/1"><b>💬 机型打卡 #1</b></a>
         &nbsp;·&nbsp;
@@ -92,7 +98,15 @@
       <p>
         <a href="https://github.com/chenshi723/codnexture/releases/latest"><b>📦 最新版本</b></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/chenshi723/codnexture/blob/main/PRIVACY.md"><b>🔒 隐私与签名</b></a>
+        <a href="https://github.com/chenshi723/codnexture/blob/main/docs/README.md"><b>📚 文档中心</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/chenshi723/codnexture/blob/main/docs/dual-flagship.zh-CN.md"><b>🧭 双旗舰指南</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://chenshi723.github.io/codnexture/"><b>🌐 交互官网</b></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/chenshi723/codnexture/blob/main/PRIVACY.md"><b>🔒 隐私</b></a>（<a href="https://github.com/chenshi723/codnexture/blob/main/PRIVACY.en.md">EN</a>）
+        &nbsp;·&nbsp;
+        <a href="https://github.com/chenshi723/codnexture/blob/main/SECURITY.md"><b>🛡️ 安全策略</b></a>
         &nbsp;·&nbsp;
         QQ 群 <code>552933101</code>
       </p>

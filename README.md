@@ -47,7 +47,7 @@
           </td>
           <td valign="middle">
             <a href="https://github.com/chenshi723/hachineo"><b>HachiNeo</b></a>&nbsp;&nbsp;<code>ha.chi.neo</code><br />
-            <sub><b>Antigravity CLI (<code>agy</code>) + Gemini</b> · 免费闭源</sub>
+            <sub><b>Antigravity CLI (<code>agy</code>) + Gemini</b> · GNU AGPL-3.0 开源</sub>
           </td>
         </tr>
       </table>
@@ -81,14 +81,14 @@
           </td>
           <td valign="middle">
             <a href="https://github.com/chenshi723/codnexture"><b>Codnexture</b></a>&nbsp;&nbsp;<code>ha.chi.codnexture</code><br />
-            <sub><b>OpenAI Codex (<code>codex-app-server</code>)</b> · 免费内测</sub>
+            <sub><b>OpenAI Codex (<code>codex-app-server</code>)</b> · GNU AGPL-3.0 开源</sub>
           </td>
         </tr>
       </table>
       <p>
         <a href="https://github.com/chenshi723/codnexture/releases/latest"><img alt="Codnexture Release" src="https://img.shields.io/github/v/release/chenshi723/codnexture?style=flat-square&color=0ea5e9&label=release" /></a>
         <img alt="16KB Page Size" src="https://img.shields.io/badge/Android_15--17-16KB_ARM64-0284c7?style=flat-square" />
-        <img alt="Free Beta" src="https://img.shields.io/badge/%E5%85%8D%E8%B4%B9%E5%86%85%E6%B5%8B-QQ_552933101-f97316?style=flat-square" />
+        <a href="https://github.com/chenshi723/codnexture/stargazers"><img alt="Codnexture Stars" src="https://img.shields.io/github/stars/chenshi723/codnexture?style=flat-square&color=0ea5e9" /></a>
       </p>
       <ul>
         <li><b>官方 Codex + 自研 16KB 内核</b>：原生适配 Android 15–17 的 16KB 页大小，支持 ChatGPT 登录、官方 Key 与多兼容端点切换</li>
@@ -159,7 +159,7 @@
 | 社区 / 频道 | 入口 | 说明 |
 | --- | --- | --- |
 | **HachiNeo 交流群** | QQ 群 **`1137344968`** · [机型打卡 #1](https://github.com/chenshi723/hachineo/discussions/1) | 使用交流、机型适配反馈、功能许愿池 |
-| **Codnexture 内测群** | QQ 群 **`552933101`** · [Issues 反馈](https://github.com/chenshi723/codnexture/issues) | 免费领取内测激活码、版本测试与问题反馈 |
+| **Codnexture 交流群** | QQ 群 **`552933101`** · [Issues 反馈](https://github.com/chenshi723/codnexture/issues) | 使用交流、版本测试与问题反馈（已全面开源，免激活码） |
 
 <br />
 
